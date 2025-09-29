@@ -1,7 +1,7 @@
 // Año Bisiesto
-const anio = 2024;
-if ((anio % 4 === 0 && anio % 100 !== 0) || anio % 400 === 0) {
-  console.log(anio + " es bisiesto");
+const año = 2024;
+if ((año % 4 === 0 && año % 100 !== 0) || año % 400 === 0) {
+  console.log(año + " es bisiesto");
 } else {
-  console.log(anio + " no es bisiesto");
+  console.log(año + " no es bisiesto");
 }
